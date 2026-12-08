@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Стартап Студия</title>
+    <link rel="stylesheet" href="login-style.css">
+    <!-- Unicons -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#home" class="nav_logo">Стартап Студия</a>
+            <ul class="nav_items">
+                <li class="nav_item">
+                    <a href="#home" class="nav_link">Главная</a>
+                    <a href="#about" class="nav_link">О нас</a>
+                    <a href="#public-projects" class="nav_link">Проекты</a>
+                    <a href="#contact" class="nav_link">Контакты</a>
+                </li>
+            </ul>
+            <button class="button open-login-form" id="form-open">Вход</button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="hero_content">
+            <h1>Стартап Студия</h1>
+            <p>Платформа для управления проектами, задачами и командой вашего стартапа — от идеи до запуска.</p>
+            <div class="hero_actions">
+                <button class="button button_filled open-login-form" id="form-open-hero">Войти в систему</button>
+                <a href="#about" class="button button_outline">Узнать больше</a>
+            </div>
+        </div>
+
+        <div class="form_container">
+            <i class="uil uil-times form_close"></i>
+            <!-- Login Form -->
+            <div class="form login_form">
+                <form id="loginForm">
+                    <h2>Вход в систему</h2>
+
+                    <div class="input_box">
+                        <input type="text" id="username" placeholder="Введите логин" required />
+                        <i class="uil uil-user email"></i>
+                    </div>
+                    <div class="input_box">
+                        <input type="password" id="password" placeholder="Введите пароль" required />
+                        <i class="uil uil-lock password"></i>
+                        <i class="uil uil-eye-slash pw_hide"></i>
+                    </div>
+
+                    <div class="option_field">
+                        <span class="checkbox">
+                            <input type="checkbox" id="check" />
+                            <label for="check">Запомнить меня</label>
+                        </span>
+                        <a href="#" class="forgot_pw">Забыли пароль?</a>
+                    </div>
+
+                    <button type="submit" class="button">Войти</button>
+
+                    <div class="login_signup">Нет аккаунта? <a href="#" id="signup">Регистрация</a></div>
+                    
+                    <div class="test-credentials">
+                        <p><strong>Тестовые данные:</strong></p>
+                        <p>Менеджер: admin / 1234</p>
+                        <p>Участник: user / 1234</p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Signup Form -->
+            <div class="form signup_form">
+                <form id="signupForm">
+                    <h2>Регистрация</h2>
+
+                    <div class="input_box">
+                        <input type="text" id="signup-username" placeholder="Введите логин" required />
+                        <i class="uil uil-user email"></i>
+                    </div>
+                    <div class="input_box">
+                        <input type="email" id="signup-email" placeholder="Введите email" required />
+                        <i class="uil uil-envelope-alt email"></i>
+                    </div>
+                    <div class="input_box">
+                        <input type="password" id="signup-password" placeholder="Создайте пароль" required />
+                        <i class="uil uil-lock password"></i>
+                        <i class="uil uil-eye-slash pw_hide"></i>
+                    </div>
+                    <div class="input_box">
+                        <input type="password" id="signup-confirm-password" placeholder="Подтвердите пароль" required />
+                        <i class="uil uil-lock password"></i>
+                        <i class="uil uil-eye-slash pw_hide"></i>
+                    </div>
+
+                    <button type="submit" class="button">Зарегистрироваться</button>
+
+                    <div class="login_signup">Уже есть аккаунт? <a href="#" id="login">Войти</a></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="info-section" id="about">
+        <div class="info-container">
+            <h2 class="info-title">О нас</h2>
+            <p class="info-lead">
+                «Стартап Студия» — внутренняя платформа для команд, которые запускают и развивают
+                стартап-проекты. Мы объединяем управление проектами, задачами и составом команды
+                в едином рабочем пространстве.
+            </p>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="uil uil-apps"></i>
+                    <h3>Проекты</h3>
+                    <p>Ведите неограниченное количество проектов, отслеживайте статусы и сроки в одном месте.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="uil uil-list-ul"></i>
+                    <h3>Задачи</h3>
+                    <p>Разбивайте проекты на задачи, назначайте исполнителей и приоритеты.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="uil uil-users-alt"></i>
+                    <h3>Команда</h3>
+                    <p>Держите состав команды и роли участников под рукой в любой момент.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты (публичная витрина) -->
+    <section class="info-section info-section_alt" id="public-projects">
+        <div class="info-container">
+            <h2 class="info-title">Проекты студии</h2>
+            <p class="info-lead">Немного цифр о том, что уже происходит на платформе.</p>
+            <div class="stats-grid" id="publicStatsGrid">
+                <div class="stat-box">
+                    <span class="stat-value" id="publicTotalProjects">—</span>
+                    <span class="stat-label">Всего проектов</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="publicActiveProjects">—</span>
+                    <span class="stat-label">Активных проектов</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="publicCompletedTasks">—</span>
+                    <span class="stat-label">Задач выполнено</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="publicTeamMembers">—</span>
+                    <span class="stat-label">Участников команды</span>
+                </div>
+            </div>
+            <p class="info-note">Полный список проектов и задач доступен после входа в систему.</p>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="info-section" id="contact">
+        <div class="info-container">
+            <h2 class="info-title">Контакты</h2>
+            <p class="info-lead">Есть вопросы по платформе? Свяжитесь с нами удобным способом.</p>
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:kamikadthe.tv@gmail.com">
+                    <i class="uil uil-envelope"></i>
+                    <span>kamikadthe.tv@gmail.com</span>
+                </a>
+                <a class="contact-card" href="tel:+79021603216">
+                    <i class="uil uil-phone"></i>
+                    <span>+7 (902) 160-32-16</span>
+                </a>
+                <div class="contact-card">
+                    <i class="uil uil-map-marker"></i>
+                    <span>Учебный проект — адрес уточняется</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© 2026 Стартап Студия. Учебный проект.</p>
+    </footer>
+
+    <script src="login-script.js"></script>
+</body>
+</html>
